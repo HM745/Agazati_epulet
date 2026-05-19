@@ -1,0 +1,3 @@
+import epuletek 
+
+epuletek.teljes()
